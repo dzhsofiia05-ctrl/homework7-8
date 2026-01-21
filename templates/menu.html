@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu</title>
+</head>
+<body>
+    <h1>Наше меню</h1>
+
+    {% for item in menu %}
+        <div>
+            <h2>{{ item.title }}</h2>
+            <p>{{ item.description }}</p>
+            <strong>Цена: {{ item.price }} сом</strong>
+            <hr>
+        </div>
+    {% endfor %}
+
+</body>
+</html>
